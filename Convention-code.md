@@ -1,6 +1,6 @@
-# nom des branches
+# Nom des branches
 
-* dev/NOMISSUE -> pour dev / build
-* fix/issue-NUMBER -> pour bug
+* dev/[issue-id] -> pour dev / build
+* fix/[issue-id] -> pour bug
 
-# commit 
+# Format des commits
