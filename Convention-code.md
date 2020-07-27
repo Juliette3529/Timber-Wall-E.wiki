@@ -1,4 +1,4 @@
 # nom des branch
 
 * dev-NOMISSUE -> pour dev
-* fix-NOMISSUE -> pour bug
+* fix/issue-NUMBER -> pour bug
