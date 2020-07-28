@@ -4,3 +4,4 @@
 
 # ICI remarques sécurité
 - Il n'y a aucun contrôle du contenu d'une requête PUT.
+- Tout le monde peut accéder au robot car il n'y a aucun système d'authentification
