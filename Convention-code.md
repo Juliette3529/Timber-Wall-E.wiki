@@ -1,7 +1,16 @@
 # Nom des branches
 
-* dev/[issue-id] -> pour dev / build
+Branche de BUILD : 
+
+* dev/[issue-id] ou feature/[issue-id] -> pour dev de fonctionnalité
 * fix/[issue-id] -> pour bug
+
+Branche de TEST : 
+* test/[issue-id]
+
+Branche de PROD : 
+* develop = préprod
+* master = prod
 
 # Format des commits
 
