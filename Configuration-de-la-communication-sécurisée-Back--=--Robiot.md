@@ -51,7 +51,8 @@ Il suffit de déclarer trois variables d'environnement :
             sslProtocol="TLS" clientAuth="true"
     />
 ```
-  - Remplacer les sections indiquées par `${QUELQUE CHOSE}` par leur valeur
+  - Remplacer les sections indiquées par `${QUELQUE CHOSE}` par leur valeur.
+
     Cela devrait désactiver le port non sécurisé et en créer un sécurisé sur le port `8443`.
 
 ## Notes
