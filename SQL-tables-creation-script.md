@@ -1,3 +1,4 @@
+```sql
 Create table Users
 (
 	Id BIGINT IDENTITY,
@@ -56,3 +57,4 @@ Create Table Breakpoint
 	ADD Constraint FK_Circuit Foreign key (Circuit) References Circuit(Id),
 	ADD Constraint FK_Obstacles Foreign key (Obstacles) References Obstacles(Id)
 ) 
+```
